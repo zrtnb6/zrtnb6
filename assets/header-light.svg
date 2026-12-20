@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-label="zrtnb6 — native apps, automation, self-hosting">
+  <defs>
+    <radialGradient id="glow" cx="78%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#059669" stop-opacity="0.12"/>
+      <stop offset="55%" stop-color="#059669" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#059669" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sweep" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%" stop-color="#059669" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#059669" stop-opacity="0.22"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="420" rx="24" fill="#f7f7f4"/>
+  <rect width="1200" height="420" rx="24" fill="url(#glow)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="418.5" rx="23.25" fill="none" stroke="#111827" stroke-opacity="0.10"/>
+
+  <!-- radar motif -->
+  <g fill="none" stroke="#111827">
+    <circle cx="948" cy="210" r="54" stroke-opacity="0.16"/>
+    <circle cx="948" cy="210" r="104" stroke-opacity="0.12"/>
+    <circle cx="948" cy="210" r="154" stroke-opacity="0.09"/>
+    <circle cx="948" cy="210" r="204" stroke-opacity="0.06"/>
+    <line x1="744" y1="210" x2="1152" y2="210" stroke-opacity="0.07"/>
+    <line x1="948" y1="6" x2="948" y2="414" stroke-opacity="0.07"/>
+  </g>
+  <path d="M948 210 L948 56 A154 154 0 0 1 1057 101 Z" fill="url(#sweep)"/>
+  <line x1="948" y1="210" x2="1057" y2="101" stroke="#059669" stroke-opacity="0.55" stroke-width="1.5"/>
+  <circle cx="948" cy="210" r="4" fill="#059669"/>
+  <circle cx="1018" cy="146" r="5" fill="#059669"/>
+  <circle cx="1018" cy="146" r="11" fill="none" stroke="#059669" stroke-opacity="0.35"/>
+  <circle cx="878" cy="278" r="3.5" fill="#111827" fill-opacity="0.45"/>
+  <circle cx="1064" cy="292" r="3" fill="#111827" fill-opacity="0.30"/>
+
+  <!-- copy -->
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif">
+    <circle cx="76" cy="92" r="4" fill="#059669"/>
+    <text x="92" y="97" font-size="15" font-weight="600" letter-spacing="4" fill="#5b6672">NATIVE APPS · AUTOMATION · SELF-HOSTING</text>
+
+    <text x="72" y="196" font-size="96" font-weight="700" letter-spacing="-2" fill="#101418">zrtnb6</text>
+
+    <text x="76" y="248" font-size="25" fill="#3d4652">Building quiet, useful tools for Apple platforms —</text>
+    <text x="76" y="286" font-size="25" fill="#3d4652">and the infrastructure behind them.</text>
+
+    <line x1="76" y1="332" x2="560" y2="332" stroke="#111827" stroke-opacity="0.14"/>
+    <text x="76" y="364" font-size="13" font-weight="600" letter-spacing="2.5" fill="#7a8492">SWIFT · SWIFTUI · TYPESCRIPT · PYTHON · CLOUDFLARE</text>
+  </g>
+</svg>
