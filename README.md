@@ -6,9 +6,9 @@
 
 <br>
 
-I build small, native tools for Apple platforms — mostly things I needed myself, polished until they feel effortless. Around them sits a layer of automation and self-hosted infrastructure that keeps everything running quietly.
+I love small, beautiful native apps — born from my own real needs.
 
-我做小而精的 Apple 平台原生工具，大多源于自己的真实需求；也折腾自动化与自托管，让它们安静、可靠地跑着。
+喜欢小而美的原生程序，源于自己的真实需求。
 
 ### Featured work
 
